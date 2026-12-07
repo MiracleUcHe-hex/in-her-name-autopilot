@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+videos/
+__pycache__/
+*.pyc
+*.pyo
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+.DS_Store
+Thumbs.db
